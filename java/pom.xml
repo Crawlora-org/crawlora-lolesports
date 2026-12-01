@@ -8,7 +8,7 @@
   <version>0.2.0</version>
   <packaging>jar</packaging>
   <name>Crawlora LoL Esports Java Client</name>
-  <description>Java client for Crawlora's hosted LoL Esports API, with leagues, schedules, live and completed events, teams, players, and game details. Requires a Crawlora API key.</description>
+  <description>Java client for Crawlora's hosted LoL Esports API. Access leagues, schedules, live and completed events, teams, players, and game details. Requires a Crawlora API key.</description>
   <url>https://crawlora.net/?utm_source=maven-central&amp;utm_medium=referral&amp;utm_campaign=platform-clients&amp;utm_content=lolesports-java-homepage</url>
   <licenses><license><name>MIT License</name><url>https://opensource.org/licenses/MIT</url><distribution>repo</distribution></license></licenses>
   <developers><developer><name>Crawlora</name><organization>Crawlora</organization><organizationUrl>https://crawlora.net/?utm_source=maven-central&amp;utm_medium=referral&amp;utm_campaign=platform-clients&amp;utm_content=lolesports-java-organization-homepage</organizationUrl></developer></developers>

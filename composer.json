@@ -1,6 +1,6 @@
 {
   "name": "crawlora/lolesports",
-  "description": "Crawlora LoL Esports API client with 13 endpoints for leagues, schedules, live and completed events, teams, players, and game details",
+  "description": "PHP client for Crawlora's hosted LoL Esports API. Access leagues, schedules, live and completed events, teams, players, and game details.",
   "keywords": [
     "crawlora",
     "api-client",
@@ -45,6 +45,6 @@
   "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=lolesports-php-homepage",
   "support": {
     "source": "https://github.com/Crawlora-org/crawlora-lolesports",
-    "docs": "https://crawlora.net/docs?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=lolesports-php-api-docs"
+    "docs": "https://github.com/Crawlora-org/crawlora-lolesports/blob/main/php/README.md"
   }
 }
