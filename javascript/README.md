@@ -3,6 +3,8 @@
 JavaScript and TypeScript client for Crawlora's hosted LoL Esports API.
 It exposes 13 API endpoints for leagues, schedules, live and completed events, teams, players, and game details through [Crawlora](https://crawlora.net/?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=lolesports-javascript-homepage). It does not run a browser or scrape LoL Esports locally. A Crawlora account and `CRAWLORA_API_KEY` are required, and API use is billed under your Crawlora account. Crawlora is independent from and not endorsed by LoL Esports or its owners.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=lolesports-javascript-playground) · [Sign up](https://crawlora.net/signup?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=lolesports-javascript-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=lolesports-javascript-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=lolesports-javascript-pricing)
+
 ## Install
 
 ```sh

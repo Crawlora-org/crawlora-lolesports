@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.name = "crawlora-lolesports"
   spec.version = Crawlora::Lolesports::VERSION
   spec.summary = "LoL Esports API client for Crawlora (13 endpoints)"
-  spec.description = "Ruby client for Crawlora's hosted LoL Esports API. Covers leagues, schedules, live and completed events, teams, players, and game details across 13 endpoints."
+  spec.description = "Ruby client for Crawlora's hosted LoL Esports API. Access leagues, schedules, live and completed events, teams, players, and game details. Requires a Crawlora API key."
   spec.authors = ["Crawlora"]
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6"
